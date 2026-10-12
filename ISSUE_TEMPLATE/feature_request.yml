@@ -1,0 +1,29 @@
+name: Feature request
+description: Propose an improvement with a clear user or operational outcome.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or need
+      description: What user, workflow, or operational problem should be solved?
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Desired outcome
+      description: Describe the result rather than prescribing an implementation unless the implementation constraint matters.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context and constraints
+      description: Include compatibility, security, performance, deployment, language, or workflow constraints that materially affect the request.
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Supporting evidence
+      description: Examples, screenshots, measurements, links, or reproducible cases. Remove secrets and personal data.

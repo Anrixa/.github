@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security report
+    url: https://anrixa.com/contact/
+    about: Do not open public security issues. Use the security contact listed on the Anrixa contact page.
+  - name: Product support
+    url: https://anrixa.com/support/
+    about: Use Anrixa support for product and user-facing support requests.
+  - name: Project enquiry
+    url: https://anrixa.com/contact/
+    about: Start a new AI, software, automation, or engineering project with Anrixa.
